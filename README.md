@@ -1,16 +1,18 @@
-## Hi there 👋
+### Omar Motawe
+AI & Data Science undergraduate focused on Machine Learning, Deep Learning, and Computer Vision. I build practical, end-to-end models and deploy them as lightweight web applications.
 
-<!--
-**omar-motawe/omar-motawe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Core Stack**
+- **Languages:** Python, C++, SQL
+- **ML & Deep Learning:** Scikit-Learn, TensorFlow, Keras, PyTorch
+- **Computer Vision & NLP:** OpenCV, YOLO, NLTK
+- **Data & Deployment:** Pandas, NumPy, Matplotlib, Streamlit, FastAPI
 
-Here are some ideas to get you started:
+**Featured Work**
+- **Spam Email Detector:** NLP classification pipeline using TF-IDF, NLTK, and Keras deployed with Streamlit.
+- **Bank Marketing Optimization:** Deep learning model predicting customer term deposit subscriptions.
+- **Real-time Detection Systems:** Live object and fire detection pipelines built with OpenCV.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Links**
+- [LinkedIn](your-linkedin-url)
+- [Upwork](your-upwork-url)
+- [Email](mailto:your-email@example.com)
